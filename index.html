@@ -1,0 +1,135 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DAOANHKHOA Academy</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-icon">DA</div>
+      <div>
+        <h2>DAOANHKHOA</h2>
+        <span>ACADEMY</span>
+      </div>
+    </div>
+
+    <div class="side-label">MENU CHÍNH</div>
+    <nav>
+      <a href="#home" class="nav-link active">⌂ <span>Tổng quan</span></a>
+      <a href="#courses" class="nav-link">▤ <span>Khóa học</span></a>
+      <a href="#saved" class="nav-link">♡ <span>Đã lưu</span></a>
+    </nav>
+
+    <div class="sidebar-bottom">
+      <div class="side-card">
+        <div class="mini-logo">DA</div>
+        <b>DAOANHKHOA HUB</b>
+        <p>Learn. Build. Improve.</p>
+      </div>
+      <span class="copyright">© 2026 DAOANHKHOA</span>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <div class="mobile-brand">DAOANHKHOA <span>ACADEMY</span></div>
+      <div class="top-right">
+        <span class="online-dot"></span>
+        <span>Hệ thống đang hoạt động</span>
+      </div>
+    </header>
+
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <div class="eyebrow"><span></span> KNOWLEDGE IS POWER</div>
+        <h1>HỌC TẬP.<br><span>PHÁT TRIỂN.</span><br>LÀM CHỦ.</h1>
+        <p>Nền tảng học tập và chia sẻ kiến thức công nghệ của DAOANHKHOA.</p>
+        <a href="#courses" class="primary-btn">Khám phá khóa học <span>→</span></a>
+      </div>
+      <div class="hero-decoration">
+        <div class="circle circle-one"></div>
+        <div class="circle circle-two"></div>
+        <div class="hero-logo">DA<span>.</span></div>
+        <div class="hero-caption">ACADEMY / 2026</div>
+      </div>
+    </section>
+
+    <section class="stats">
+      <div class="stat-box"><span>01</span><b id="courseCount">0</b><small>KHÓA HỌC</small></div>
+      <div class="stat-box"><span>02</span><b>100%</b><small>HỌC TRỰC TUYẾN</small></div>
+      <div class="stat-box"><span>03</span><b id="savedCount">0</b><small>ĐÃ LƯU</small></div>
+    </section>
+
+    <section class="courses-section" id="courses">
+      <div class="section-heading">
+        <div>
+          <div class="eyebrow">LEARNING CENTER</div>
+          <h2>Khám phá <span>khóa học</span></h2>
+          <p>Lựa chọn kiến thức phù hợp với mục tiêu của bạn.</p>
+        </div>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <span>⌕</span>
+          <input id="searchInput" type="text" placeholder="Tìm kiếm khóa học...">
+        </div>
+        <select id="categoryFilter">
+          <option value="all">Tất cả danh mục</option>
+          <option value="code">Lập trình</option>
+          <option value="game">Phát triển game</option>
+          <option value="web">Thiết kế web</option>
+          <option value="tool">Công cụ</option>
+        </select>
+      </div>
+
+      <div class="course-grid" id="courseGrid"></div>
+      <div class="empty-state" id="emptyState" hidden>
+        <span>⌕</span>
+        <h3>Không tìm thấy khóa học</h3>
+        <p>Thử từ khóa hoặc danh mục khác.</p>
+      </div>
+    </section>
+
+    <section class="saved-section" id="saved">
+      <div class="section-heading">
+        <div>
+          <div class="eyebrow">YOUR COLLECTION</div>
+          <h2>Khóa học <span>đã lưu</span></h2>
+          <p>Những nội dung bạn muốn xem lại.</p>
+        </div>
+      </div>
+      <div class="course-grid" id="savedGrid"></div>
+    </section>
+
+    <footer>
+      <div class="footer-brand">DAOANHKHOA<span>.</span></div>
+      <p>LEARN SOMETHING. BUILD SOMETHING.</p>
+      <small>© 2026 DAOANHKHOA Academy. All rights reserved.</small>
+    </footer>
+  </main>
+
+  <div class="modal-overlay" id="courseModal">
+    <div class="modal">
+      <button class="modal-close" id="modalClose">×</button>
+      <div class="modal-cover" id="modalCover"></div>
+      <div class="modal-body">
+        <div class="eyebrow">COURSE DETAILS</div>
+        <h2 id="modalTitle"></h2>
+        <span class="modal-category" id="modalCategory"></span>
+        <p id="modalDescription"></p>
+        <div class="modal-info" id="modalInfo"></div>
+        <a id="modalLink" href="#" target="_blank" rel="noopener" class="primary-btn">Bắt đầu học →</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
